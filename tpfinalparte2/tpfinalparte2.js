@@ -7,7 +7,7 @@ let imgPiso;
 
 function preload() {
   musicaFondo = loadSound("musica/475592__devern__intense-dark-action-orchestra.wav");
-  imgPiso = loadImage("data/Piso.jpeg");
+  imgPiso = loadImage("data/piso.jpeg");
 }
 
 function setup() {
