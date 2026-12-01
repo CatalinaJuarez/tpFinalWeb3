@@ -1,0 +1,461 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+/* colores */
+:root {
+    --azul-noche: #081629;
+    --azul-oscuro: #0b1e35;
+    --azul-claro: #19334d;
+
+    --dorado: #e6bd32;
+    --dorado-claro: #ffdc65;
+
+    --texto: #f3eee3;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--azul-noche);
+    color: var(--texto);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* menu de navegacion */
+.navbar {
+    background-color: #030d19;
+    border-bottom: 1px solid var(--dorado);
+    padding: 13px 0;
+}
+
+.navbar-brand {
+    color: var(--dorado-claro);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand:hover {
+    color: var(--dorado);
+}
+
+.nav-link {
+    color: var(--texto);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: var(--dorado-claro);
+}
+
+/* portada */
+.portada {
+    background-color: var(--azul-noche);
+    padding: 90px 0;
+    border-bottom: 1px solid var(--dorado);
+}
+
+.portada h1 {
+    color: var(--dorado-claro);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.portada p {
+    line-height: 1.8;
+}
+
+/* imagen de portada */
+.imagen-portada {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid var(--dorado);
+    border-radius: 14px;
+    background-color: var(--azul-claro);
+    box-shadow: 0 0 18px rgba(230, 189, 50, 0.12);
+}
+
+.imagen-portada img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* etiquetas */
+.etiqueta {
+    color: var(--dorado-claro);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+/* botones de la portada */
+.portada .btn {
+    border: 2px solid var(--dorado);
+    background-color: transparent;
+    color: var(--dorado-claro);
+    font-weight: 600;
+    padding: 10px 20px;
+    margin-right: 8px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.portada .btn:hover {
+    background-color: var(--dorado);
+    border-color: var(--dorado);
+    color: var(--azul-noche);
+}
+
+/* secciones */
+section {
+    position: relative;
+    padding: 85px 0;
+    background-color: var(--azul-oscuro);
+}
+
+section:nth-of-type(even) {
+    background-color: var(--azul-noche);
+}
+
+/* separadores entre las secciones */
+section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 8%;
+    width: 84%;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        var(--dorado),
+        var(--dorado-claro),
+        var(--dorado),
+        transparent
+    );
+}
+
+section::after {
+    content: "✦";
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--dorado-claro);
+    font-size: 22px;
+    line-height: 26px;
+    background-color: var(--azul-oscuro);
+    padding: 0 18px;
+}
+
+section:nth-of-type(even)::after {
+    background-color: var(--azul-noche);
+}
+
+/* seccion proceso */
+.encabezado-seccion {
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+}
+
+.encabezado-seccion h2 {
+    color: var(--texto);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 46px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.encabezado-izquierda {
+    text-align: left;
+}
+
+.encabezado-centrado {
+    text-align: left;
+}
+
+/* textos */
+.bloque-texto {
+    background-color: rgba(3, 13, 25, 0.35);
+    border: 2px solid rgba(230, 189, 50, 0.6);
+    border-radius: 14px;
+    padding: 35px;
+    line-height: 1.9;
+}
+
+#proceso .bloque-proceso {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#proceso .bloque-proceso > p {
+    margin-bottom: 18px;
+}
+
+/* referencias */
+.referencias-proceso {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.tarjeta-referencia {
+    background-color: #061426;
+    border: 1px solid rgba(230, 189, 50, 0.7);
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.tarjeta-referencia h3 {
+    color: var(--dorado-claro);
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.tarjeta-referencia h3 i {
+    font-size: 19px;
+    margin-right: 8px;
+}
+
+.tarjeta-referencia p {
+    color: var(--texto);
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* seccion historia */
+#historia .encabezado-seccion,
+#aventura .encabezado-seccion,
+#videojuego .encabezado-seccion {
+    text-align: left;
+}
+
+#historia .bloque-centrado {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#historia .bloque-centrado h3 {
+    color: var(--dorado-claro);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+/* carrusel de imagenes */
+.galeria-historia {
+    width: 100%;
+    max-width: 780px;
+    margin: 30px auto 0 auto;
+    padding: 0;
+    background-color: #030d19;
+    border: 1px solid rgba(230, 189, 50, 0.7);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.imagen-galeria {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #030d19;
+    border-radius: 9px;
+}
+
+/* flechas */
+.galeria-historia .carousel-control-prev,
+.galeria-historia .carousel-control-next {
+    width: 10%;
+}
+
+.galeria-historia .carousel-control-prev-icon,
+.galeria-historia .carousel-control-next-icon {
+    background-color: #193047;
+    border-radius: 50%;
+    padding: 18px;
+    background-size: 55%;
+}
+
+/* indicadores */
+.galeria-historia .carousel-indicators {
+    margin-bottom: 8px;
+}
+
+.galeria-historia .carousel-indicators button {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 0;
+    margin: 0 5px;
+}
+
+/* aventura y videojuego */
+.texto-presentacion {
+    max-width: 1000px;
+    margin: 0 auto 35px auto;
+    text-align: left;
+    line-height: 1.9;
+}
+
+.texto-presentacion p {
+    margin-bottom: 18px;
+}
+
+/* recuadros de los juegos */
+.marco-juego {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: var(--azul-claro);
+    border: 1px solid var(--dorado);
+    border-radius: 14px;
+    padding: 10px;
+}
+
+/* imagen y boton del juego */
+.area-juego {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: #061426;
+    border: 1px solid rgba(230, 189, 50, 0.65);
+    border-radius: 8px;
+}
+
+.area-juego img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+/* oscurece un poco la imagen */
+.area-juego::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(3, 13, 25, 0.25);
+    transition: background-color 0.3s;
+}
+
+/* boton para entrar al juego */
+.boton-acceso-juego {
+    position: absolute;
+    z-index: 2;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: inline-block;
+    padding: 14px 28px;
+    border: 2px solid var(--dorado-claro);
+    border-radius: 6px;
+    background-color: rgba(8, 22, 41, 0.8);
+    color: var(--dorado-claro);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-acceso-juego:hover {
+    background-color: var(--dorado);
+    border-color: var(--dorado);
+    color: var(--azul-noche);
+    box-shadow: 0 0 18px rgba(255, 220, 101, 0.45);
+    transform: translateX(-50%) scale(1.05);
+}
+
+/* efecto al pasar el mouse */
+.area-juego:hover img {
+    transform: scale(1.03);
+}
+
+.area-juego:hover::after {
+    background-color: rgba(3, 13, 25, 0.4);
+}
+
+/* pie de pagina */
+footer {
+    background-color: #030d19;
+    border-top: 1px solid var(--dorado);
+    padding: 25px 15px;
+    text-align: center;
+}
+
+footer p {
+    color: var(--dorado-claro);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+/* ajustes para celu */
+@media (max-width: 768px) {
+
+    .portada {
+        padding: 60px 0;
+    }
+
+    .portada h1 {
+        font-size: 44px;
+    }
+
+    .imagen-portada {
+        margin-top: 30px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    .encabezado-seccion h2 {
+        font-size: 38px;
+    }
+
+    .bloque-texto {
+        padding: 24px;
+    }
+
+    .referencias-proceso {
+        grid-template-columns: 1fr;
+    }
+
+    .boton-acceso-juego {
+        padding: 11px 18px;
+        font-size: 11px;
+        bottom: 20px;
+    }
+
+    .portada .btn {
+        margin-bottom: 10px;
+    }
+
+    .galeria-historia {
+        margin-top: 25px;
+    }
+}
